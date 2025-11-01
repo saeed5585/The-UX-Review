@@ -1,0 +1,632 @@
+/* ============= RESPONSIVE DESIGN ================= */
+
+/* الشاشات الصغيرة (موبايل) */
+@media (max-width: 768px) {
+
+  .container {
+    width: 90%;
+  }
+
+  /* ===== NAV BAR ===== */
+  .seaction-1 .nav-bar {
+    flex-direction: column;
+    gap: 10px;
+    width: 95%;
+    max-width: 95%;
+    padding: 10px;
+  }
+
+  .seaction-1 .nav-bar img{
+    display: none;
+  }
+
+
+  .seaction-1 .nav-bar .bar-contant {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .seaction-1 .nav-bar .bar-end {
+    margin: 0;
+  }
+
+  /* ===== HOME ===== */
+  .container .home {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 2cm;
+  }
+  .box-111, .box-222, .boxx, .boxxx{
+    display: none;
+  }
+
+  .container .home .home-1,
+  .container .home .home-2 {
+    width: 100%;
+    margin: 0;
+  }
+
+  .container .home .home-1 .tit-2 h1 {
+    font-size: 55px;
+  }
+
+  .container .home .home-1 .tit-3 {
+    font-size: 22px;
+    width: 100%;
+  }
+
+  .container .home .home-1 .tit-end1,
+  .container .home .home-1 .tit-end2 {
+    width: 80%;
+    padding: 20px;
+    margin-bottom: 40px;
+  }
+
+  .container .home .home-1 .tit-end1 button,
+  .container .home .home-1 .tit-end2 button {
+    font-size: 16px;
+  }
+
+  .container .home .home-2 .home-img img {
+    width: 60%;
+    height: auto;
+    margin-bottom: 50px;
+  }
+
+  .container .home .home-2 .home-img p {
+    font-size: 12px;
+    right: 180px;
+  }
+
+  /* ====== SECTION 2 ====== */
+  .seaction-2 .container {
+    flex-direction: column;
+  }
+
+  .seaction-2 .container .sec-left,
+  .seaction-2 .container .sec-right {
+    width: 100%;
+  }
+
+  .seaction-2 .container .sec-left .left-2,
+  .seaction-2 .container .sec-left .left-3,
+  .seaction-2 .container .sec-left .left-4 {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .seaction-2 .container .sec-left .left-2 .left-img,
+  .seaction-2 .container .sec-left .left-3 .left-img,
+  .seaction-2 .container .sec-left .left-4 .left-img {
+    width: 80%;
+  }
+
+  .seaction-2 .container .sec-left .left-2 .left-contant .con-1,
+  .seaction-2 .container .sec-left .left-3 .left-contant .con-1,
+  .seaction-2 .container .sec-left .left-4 .left-contant .con-1 {
+    width: 40%;
+    margin-inline: auto;
+  }
+
+  .seaction-2 .container .sec-right .right,
+  .right-0 {
+    position: static;
+    margin-top: 40px;
+  }
+
+  .seaction-2 .container .sec-left .left-5 .left-end5 button {
+    width: 80%;
+  }
+    .seaction-3 .container .item-1 h1 {
+    font-size: 35px;
+  }
+  .seaction-3 .container .item-1 p {
+    font-size: 16px;
+    text-align: center;
+  }
+  .seaction-3 .container .item-1::after {
+    width: 35%;
+    left: 32.5%;
+    height: 6px;
+  }
+
+  .seaction-3 .container .item-2 {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .seaction-3 .container .item-2 .box1,
+  .seaction-3 .container .item-2 .box2,
+  .seaction-3 .container .item-2 .box3 {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .seaction-3 .container .item-2 .box-meet2 p {
+    width: 100%;
+  }
+
+  .seaction-3 .container .item-2 .box-meet1 img {
+    width: 60%;
+  }
+
+  .boxx, .boxxx {
+    width: 8%;
+    height: 15%;
+  }
+  /* seaction 4 */
+    .seaction4 .space {
+    height: 50px;
+  }
+
+  .seaction4 .container .head h1 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .seaction4 .container .head p {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .seaction4 .container .head::after {
+    width: 40%;
+    top: 120px;
+    left: 30%;
+    height: 6px;
+  }
+
+  .body {
+    flex-direction: column;
+    padding: 10px;
+    gap: 20px;
+  }
+
+  .left-6, .right-6 {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .left-6 .left5-h h1 {
+    font-size: 26px;
+    margin-top: 20px;
+  }
+
+  .left-6 .left5-h p {
+    font-size: 16px;
+    padding: 15px;
+  }
+
+  .left6-contant .contant-img-1 img,
+  .left6-contant .contant-img-2 img,
+  .left6-contant .contant-img-3 img,
+  .left6-contant .contant-img-4 img {
+    width: 10%;
+    padding: 8px;
+  }
+
+  .left6-button {
+    justify-content: center;
+  }
+
+  .left6-button button {
+    width: 80%;
+    padding: 18px 30px;
+  }
+
+  .left6-button button h2 {
+    font-size: 12px;
+  }
+
+  .right-6 h1 {
+    font-size: 25px;
+    text-align: center;
+  }
+
+  .right-6 .right6-box1,
+  .right-6 .right6-box2,
+  .right-6 .right6-box3 {
+    padding: 15px;
+  }
+
+  .right-6 .right6-box1 .box-p,
+  .right-6 .right6-box2 .box-p,
+  .right-6 .right6-box3 .box-p {
+    font-size: 16px;
+  }
+
+  .right-6 .right6-box1 .box-img img,
+  .right-6 .right6-box2 .box-img img,
+  .right-6 .right6-box3 .box-img img {
+    width: 18%;
+  }
+
+  .right-6 .right6-box1 .box-img .img-head h4,
+  .right-6 .right6-box2 .box-img .img-head h4,
+  .right-6 .right6-box3 .box-img .img-head h4 {
+    font-size: 15px;
+  }
+.footer .container .foot-start {
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+  }
+
+  .foot-start .start-1,
+  .foot-start .start-2,
+  .foot-start .start-3 {
+    width: 100%;
+    text-align: center;
+  }
+  .foot-start .start-1 .st-body {
+    align-self: center;
+  }
+.foot-start .start-1 .space {
+  display: none;
+}
+
+
+  .foot-start .start-1 .start-head {
+    flex-direction: column;
+    gap: 15px;
+  }
+.foot-start .start-2 .foot-link {
+  display: flex;
+  flex-direction: row;
+
+}
+
+  .foot-start .start-1 .start-head .st-h h1,
+  .foot-start .start-2 h1,
+  .foot-start .start-3 h1 {
+    font-size: 22px;
+  }
+
+  .foot-start .start-3 .email0 .em0 {
+    font-size: 16px;
+    padding: 15px;
+  }
+
+  .foot-start .start-3 .email0 button {
+    font-size: 16px;
+    padding: 15px;
+  }
+
+  .foot-end {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .foot-end .caption {
+    margin-bottom: 20px;
+  }
+
+  .foot-end .caption-link a {
+    display: inline-block;
+    margin: 5px 10px;
+  }
+}
+
+
+
+
+/* ============Tablet========= */
+@media (min-width: 769px) and (max-width: 1280px) {
+  .container {
+    width: 90%;
+  }
+
+  /* ===== NAV BAR ===== */
+  .seaction-1 .nav-bar {
+    flex-direction: column;
+    gap: 10px;
+    width: 95%;
+    max-width: 95%;
+    padding: 10px;
+  }
+
+  .seaction-1 .nav-bar img{
+    display: none;
+  }
+
+
+  .seaction-1 .nav-bar .bar-contant {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .seaction-1 .nav-bar .bar-end {
+    margin: 0;
+  }
+
+  /* ===== HOME ===== */
+  .container .home {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 2cm;
+  }
+  .box-111, .box-222, .boxx, .boxxx{
+    display: none;
+  }
+
+  .container .home .home-1,
+  .container .home .home-2 {
+    width: 100%;
+    margin: 0;
+  }
+
+  .container .home .home-1 .tit-2 h1 {
+    font-size: 55px;
+  }
+
+  .container .home .home-1 .tit-3 {
+    font-size: 22px;
+    width: 100%;
+  }
+
+  .container .home .home-1 .tit-end1,
+  .container .home .home-1 .tit-end2 {
+    width: 80%;
+    padding: 20px;
+    margin-bottom: 40px;
+  }
+
+  .container .home .home-1 .tit-end1 button,
+  .container .home .home-1 .tit-end2 button {
+    font-size: 16px;
+  }
+
+  .container .home .home-2 .home-img img {
+    width: 60%;
+    height: auto;
+    margin-bottom: 50px;
+  }
+
+  .container .home .home-2 .home-img p {
+    font-size: 12px;
+    right: 180px;
+  }
+
+  /* ====== SECTION 2 ====== */
+  .seaction-2 .container {
+    flex-direction: column;
+  }
+
+  .seaction-2 .container .sec-left,
+  .seaction-2 .container .sec-right {
+    width: 100%;
+  }
+
+  .seaction-2 .container .sec-left .left-2,
+  .seaction-2 .container .sec-left .left-3,
+  .seaction-2 .container .sec-left .left-4 {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .seaction-2 .container .sec-left .left-2 .left-img,
+  .seaction-2 .container .sec-left .left-3 .left-img,
+  .seaction-2 .container .sec-left .left-4 .left-img {
+    width: 80%;
+  }
+
+  .seaction-2 .container .sec-left .left-2 .left-contant .con-1,
+  .seaction-2 .container .sec-left .left-3 .left-contant .con-1,
+  .seaction-2 .container .sec-left .left-4 .left-contant .con-1 {
+    width: 40%;
+    margin-inline: auto;
+  }
+
+  .seaction-2 .container .sec-right .right,
+  .right-0 {
+    position: static;
+    margin-top: 40px;
+  }
+
+  .seaction-2 .container .sec-left .left-5 .left-end5 button {
+    width: 80%;
+  }
+    .seaction-3 .container .item-1 h1 {
+    font-size: 35px;
+  }
+  .seaction-3 .container .item-1 p {
+    font-size: 16px;
+    text-align: center;
+  }
+  .seaction-3 .container .item-1::after {
+    width: 35%;
+    left: 32.5%;
+    height: 6px;
+  }
+
+  .seaction-3 .container .item-2 {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .seaction-3 .container .item-2 .box1,
+  .seaction-3 .container .item-2 .box2,
+  .seaction-3 .container .item-2 .box3 {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .seaction-3 .container .item-2 .box-meet2 p {
+    width: 100%;
+  }
+
+  .seaction-3 .container .item-2 .box-meet1 img {
+    width: 60%;
+  }
+
+  .boxx, .boxxx {
+    width: 8%;
+    height: 15%;
+  }
+  /* seaction 4 */
+    .seaction4 .space {
+    height: 50px;
+  }
+
+  .seaction4 .container .head h1 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .seaction4 .container .head p {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .seaction4 .container .head::after {
+    width: 40%;
+    top: 120px;
+    left: 30%;
+    height: 6px;
+  }
+
+  .body {
+    flex-direction: column;
+    padding: 10px;
+    gap: 20px;
+  }
+
+  .left-6, .right-6 {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .left-6 .left5-h h1 {
+    font-size: 26px;
+    margin-top: 20px;
+  }
+
+  .left-6 .left5-h p {
+    font-size: 16px;
+    padding: 15px;
+  }
+
+  .left6-contant .contant-img-1 img,
+  .left6-contant .contant-img-2 img,
+  .left6-contant .contant-img-3 img,
+  .left6-contant .contant-img-4 img {
+    width: 10%;
+    padding: 8px;
+  }
+
+  .left6-button {
+    justify-content: center;
+  }
+
+  .left6-button button {
+    width: 80%;
+    padding: 18px 30px;
+  }
+
+  .left6-button button h2 {
+    font-size: 12px;
+  }
+
+  .right-6 h1 {
+    font-size: 25px;
+    text-align: center;
+  }
+
+  .right-6 .right6-box1,
+  .right-6 .right6-box2,
+  .right-6 .right6-box3 {
+    padding: 15px;
+  }
+
+  .right-6 .right6-box1 .box-p,
+  .right-6 .right6-box2 .box-p,
+  .right-6 .right6-box3 .box-p {
+    font-size: 16px;
+  }
+
+  .right-6 .right6-box1 .box-img img,
+  .right-6 .right6-box2 .box-img img,
+  .right-6 .right6-box3 .box-img img {
+    width: 18%;
+  }
+
+  .right-6 .right6-box1 .box-img .img-head h4,
+  .right-6 .right6-box2 .box-img .img-head h4,
+  .right-6 .right6-box3 .box-img .img-head h4 {
+    font-size: 15px;
+  }
+.footer .container .foot-start {
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+  }
+
+  .foot-start .start-1,
+  .foot-start .start-2,
+  .foot-start .start-3 {
+    width: 100%;
+    text-align: center;
+  }
+  .foot-start .start-1 .st-body {
+    align-self: center;
+  }
+.foot-start .start-1 .space {
+  display: none;
+}
+
+
+  .foot-start .start-1 .start-head {
+    flex-direction: column;
+    gap: 15px;
+  }
+.foot-start .start-2 .foot-link {
+  display: flex;
+
+}
+
+  .foot-start .start-1 .start-head .st-h h1,
+  .foot-start .start-2 h1,
+  .foot-start .start-3 h1 {
+    font-size: 22px;
+  }
+
+  .foot-start .start-3 .email0 .em0 {
+    font-size: 16px;
+    padding: 15px;
+  }
+
+  .foot-start .start-3 .email0 button {
+    font-size: 16px;
+    padding: 15px;
+  }
+
+  .foot-end {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .foot-end .caption {
+    margin-bottom: 20px;
+  }
+
+  .foot-end .caption-link a {
+    display: inline-block;
+    margin: 5px 10px;
+  }
+}
+
+
+
+
+
+
+
+
